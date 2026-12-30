@@ -1,0 +1,8 @@
+{
+  "name": "Baker Bookkeeping & Tax",
+  "description": "Local tax preparation, electronic tax filing, bookkeeping, and accounting services by Julia Baker with native online appointment scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

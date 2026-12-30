@@ -1,0 +1,10 @@
+.playwright-cli
+.gmp_cache
+.aistudio
+public/assets/aistudio
+.env
+.env.local
+.env.*.local
+*.test.ts
+node_modules
+dist
